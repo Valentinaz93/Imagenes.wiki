@@ -16,4 +16,4 @@
 
 ![Encabezadoa](https://github.com/Valentinaz93/Imagenes/blob/main/Captura9.PNG)
 
-![Encabezado](https://github.com/Valentinaz93/Imagenes/blob/main/Captura1.PNG)
+![Encabezado](https://github.com/Valentinaz93/Imagenes/blob/main/Captura11.PNG)
